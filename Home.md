@@ -1,1 +1,1 @@
-18.162.211.6:8080
+XSERVER:https://xsocks.arukascloud.io"
